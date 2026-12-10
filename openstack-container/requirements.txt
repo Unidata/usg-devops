@@ -3,3 +3,4 @@ python-magnumclient==4.8.1
 python-octaviaclient==3.11.0
 python-designateclient==6.3.0
 python-manilaclient==5.5.0
+openstack-lb-info @ git+https://github.com/julienchastang/openstack-loadbalancer-info.git@29bdf7df8847d7656e99bd96be306e47b9c08870
