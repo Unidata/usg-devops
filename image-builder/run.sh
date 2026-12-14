@@ -91,8 +91,8 @@ VAR_FILE=$(cat <<VAR_FILE
   "ssh_username": "$SSH_USERNAME",
   "ssh_keypair_name": "$SSH_KEYPAIR_NAME",
   "ssh_private_key_file": "~/.ssh/id_ed25519_packer",
-  "first_boot_custom_roles_pre": "${FIRST_BOOT_CUSTOM_ROLES_PRE[@]}",
-  "first_boot_custom_roles_post": "${FIRST_BOOT_CUSTOM_ROLES_POST[@]}",
+  "firstboot_custom_roles_pre": "${FIRST_BOOT_CUSTOM_ROLES_PRE[@]}",
+  "firstboot_custom_roles_post": "${FIRST_BOOT_CUSTOM_ROLES_POST[@]}",
   "node_custom_roles_pre": "${NODE_CUSTOM_ROLES_PRE[@]}",
   "node_custom_roles_post": "${NODE_CUSTOM_ROLES_POST[@]}",
   "node_custom_roles_post_sysprep": "${NODE_CUSTOM_ROLES_POST_SYSPREP[@]}"
